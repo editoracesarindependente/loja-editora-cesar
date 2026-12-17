@@ -178,6 +178,7 @@ footer{margin-top:44px;background:var(--navy);color:#cfd7e8;border-top:3px solid
 .foot{padding:26px 0 30px;text-align:center;line-height:1.65;font-size:14.5px}
 .foot .fname{font-family:"Libre Baskerville",Georgia,serif;color:#f3ecd9;font-size:18px;letter-spacing:.05em}
 .foot a{color:var(--gold2);font-weight:700}
+.foot-wa{background:none;border:0;color:var(--gold2);font-weight:700;cursor:pointer;padding:6px 4px;min-height:36px;text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -196,7 +197,7 @@ footer{margin-top:44px;background:var(--navy);color:#cfd7e8;border-top:3px solid
   <div class="wrap foot">
     <div class="fname">EDITORA CESAR INDEPENDENTE</div>
     <div>Prof. Cesar Barroso · Pindaré-Mirim/MA</div>
-    <div>WhatsApp: <a href="https://wa.me/5598985549265" target="_blank" rel="noopener">(98) 98554-9265</a> · <a href="https://wa.me/5598984353445" target="_blank" rel="noopener">(98) 98435-3445</a></div>
+    <div>WhatsApp: <button class="foot-wa" type="button" data-wa="principal">Falar no WhatsApp</button> · <button class="foot-wa" type="button" data-wa="alt">WhatsApp alternativo</button></div>
     <div>E-mail: <a href="mailto:cesarbarroso2018@gmail.com">cesarbarroso2018@gmail.com</a></div>
     <div>Produto digital: o e-book em PDF é enviado por e-mail ou WhatsApp após a confirmação do pagamento Pix.</div>
   </div>
@@ -206,6 +207,20 @@ var PRODUCTS = [{"slug": "apostila-transpetro-terra-mar", "title": "Apostila Tra
 var CATS = ["Todos","Educação","Religião","Jurídico","Política"];
 var state = {cat:"Todos", q:""};
 var app = document.getElementById("app");
+var _waData = {principal:{k:90,d:[111,108,104,99,110,111,111,98,99,98,99,111,111]},alt:{k:60,d:[9,8,8,15,9,15,8,4,5,4,5,9,9]}};
+function _waOpen(which,msg){
+  var e=_waData[which]; if(!e) return;
+  var n=e.d.slice().reverse().map(function(c){return String.fromCharCode(c^e.k);}).join("");
+  var url=["https://","wa",".","me","/"].join("")+n+(msg?"?text="+encodeURIComponent(msg):"");
+  var a=document.createElement("a");
+  a.href=url; a.target="_blank"; a.rel="noopener noreferrer";
+  document.body.appendChild(a); a.click();
+  if(a.parentNode) a.parentNode.removeChild(a);
+}
+document.addEventListener("click",function(ev){
+  var el=ev.target&&ev.target.closest?ev.target.closest("[data-wa]"):null;
+  if(el) _waOpen(el.getAttribute("data-wa"), el.getAttribute("data-wa-msg")||"");
+});
 
 function brl(v){ return "R$ " + v.toFixed(2).replace(".",","); }
 function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
@@ -256,7 +271,7 @@ function renderHome(){
     + '<p class="bio">Autor de 41 e-books e fundador da Editora Cesar Independente, em Pindaré-Mirim/MA, escreve para que o conhecimento assuma o papel principal.</p>'
     + '<div class="hero-facts"><span>15+ anos de docência</span><span>Professor em 2 cidades</span><span>20 anos de Teologia</span><span>41 e-books publicados</span><span>Pindaré-Mirim/MA</span></div>'
     + '<div class="hero-cta"><button class="btn btn-gold" id="ver-ebooks" type="button">Ver os e-books</button>'
-    + '<a class="btn btn-wa-hero" href="https://wa.me/5598985549265?text=Ol%C3%A1%2C%20Prof.%20Cesar!%20Vim%20pela%20loja%20da%20Editora%20Cesar%20Independente%20e%20quero%20falar%20com%20voc%C3%AA." target="_blank" rel="noopener">Falar direto com o Prof. Cesar</a></div>'
+    + '<button class="btn btn-wa-hero" type="button" data-wa="principal" data-wa-msg="Olá, Prof. Cesar! Vim pela loja da Editora Cesar Independente e quero falar com você.">Falar direto com o Prof. Cesar</button></div>'
     + '<p class="hero-social">Acompanhe o autor: <a href="https://www.instagram.com/cesarbarroso2022/" target="_blank" rel="noopener">Instagram Opinião &amp; Estratégia</a><span class="sep" aria-hidden="true">·</span><a href="https://www.instagram.com/editoraci_2026/" target="_blank" rel="noopener">Instagram da editora</a><span class="sep" aria-hidden="true">·</span><a href="https://www.facebook.com/cesar.barroso.452323" target="_blank" rel="noopener">Facebook</a></p>'
     + '</div></section>'
     + '<section class="cats" aria-label="Áreas do saber">'
@@ -310,7 +325,7 @@ function renderHome(){
 function renderProduct(p){
   document.title = p.title + " — Editora Cesar Independente";
   var d = off(p);
-  var waText = encodeURIComponent('Olá! Comprei o e-book "'+p.title+'" por '+brl(p.price)+' e segue meu comprovante.');
+  var waMsg = 'Olá! Comprei o e-book "'+p.title+'" por '+brl(p.price)+' e segue meu comprovante.';
   var mail = "mailto:cesarbarroso2018@gmail.com?subject=" + encodeURIComponent("Comprovante Pix — "+p.title)
     + "&body=" + encodeURIComponent('Olá! Comprei o e-book "'+p.title+'" por '+brl(p.price)+' e segue meu comprovante em anexo.');
   var more = PRODUCTS.filter(function(x){ return x.cat===p.cat && x.slug!==p.slug; }).slice(0,4);
@@ -345,8 +360,8 @@ function renderProduct(p){
     + '<li><i>3</i><span>Receba o e-book em PDF por e-mail ou WhatsApp após a confirmação do pagamento.</span></li>'
     + '</ol>'
     + '<div class="send">'
-    + '<a class="btn btn-wa" href="https://wa.me/5598985549265?text='+waText+'" target="_blank" rel="noopener">Enviar comprovante no WhatsApp · (98) 98554-9265</a>'
-    + '<a class="btn btn-wa alt" href="https://wa.me/5598984353445?text='+waText+'" target="_blank" rel="noopener">WhatsApp alternativo · (98) 98435-3445</a>'
+    + '<button class="btn btn-wa" type="button" data-wa="principal" data-wa-msg="'+esc(waMsg)+'">Enviar comprovante no WhatsApp</button>'
+    + '<button class="btn btn-wa alt" type="button" data-wa="alt" data-wa-msg="'+esc(waMsg)+'">WhatsApp alternativo</button>'
     + '<a class="btn btn-mail" href="'+mail+'">Enviar comprovante por e-mail</a>'
     + '</div></div></div></section>'
     + (more.length ? '<section class="more"><h3>Mais e-books de '+esc(p.cat)+'</h3><div class="grid">'+more.map(card).join("")+'</div></section>' : '');
