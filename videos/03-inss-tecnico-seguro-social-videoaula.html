@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apostila INSS — Técnico do Seguro Social — Videoaula Prof. Cesar Barroso</title>
+<style>body{margin:0;background:#0a1f44;color:#fff;font-family:system-ui,sans-serif;text-align:center}
+header{padding:14px}h1{font-size:1.05rem;margin:6px 12px}p{color:#cdd8f2;font-size:.9rem}
+video{width:100%;max-width:960px;aspect-ratio:16/9;background:#000}
+#st{padding:18px;font-weight:600}a{color:#f5c542}</style></head><body>
+<header><div>📚 Editora Cesar Independente</div><h1>Apostila INSS — Técnico do Seguro Social</h1>
+<p>Videoaula de demonstração com o Prof. Cesar Barroso</p></header>
+<div id="st">Carregando a videoaula…</div>
+<video id="v" controls playsinline style="display:none"></video>
+<p><a href="../apostilas/03-inss-tecnico-seguro-social/">← Voltar para a demonstração gratuita</a></p>
+<script>
+fetch('03-inss-tecnico-seguro-social-videoaula.mp4.b64').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{
+ const bin=atob(t.trim());const bytes=new Uint8Array(bin.length);
+ for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+ const v=document.getElementById('v');
+ v.src=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));
+ document.getElementById('st').style.display='none';v.style.display='block';
+}).catch(()=>{document.getElementById('st').textContent='Não foi possível carregar o vídeo. Verifique sua internet e recarregue a página.'});
+</script></body></html>
