@@ -41,7 +41,7 @@ small.note{color:#9fb6dd;line-height:1.4;display:block;margin-top:10px}
 <div class="stats"><div class="stat"><b id="stDone">0</b><span>respondidas</span></div><div class="stat"><b id="stHit">0%</b><span>de acerto</span></div><div class="stat"><b>260</b><span>questões grátis</span></div></div>
 <div class="bar"><i id="prog"></i></div>
 <p><a class="btn btn-gold" href="#treino">▶ Começar a treinar agora</a></p>
-<a class="btn btn-ghost" href="#demos">Ver demonstrações gratuitas</a><p><a class="btn btn-ghost" href="#redes">🌐 Redes oficiais</a></p><p id="installWrap" style="display:none"><button class="btn btn-red" id="installBtn" type="button">📲 Instalar app na tela inicial</button></p><p class="sub" id="installHint" style="display:none;font-size:14px"></p>
+<a class="btn btn-ghost" href="#demos">Ver demonstrações gratuitas</a><p><a class="btn btn-ghost" href="#redes">🌐 Redes oficiais</a></p><p id="accessCounter" class="sub" aria-live="polite" style="display:none;margin-top:10px;font-weight:700">👀 <span id="accessCount">…</span> acessos ao app</p><p id="installWrap" style="display:none"><button class="btn btn-red" id="installBtn" type="button">📲 Instalar app na tela inicial</button></p><p class="sub" id="installHint" style="display:none;font-size:14px"></p>
 </section>
 
 <h2 id="treino">🎯 Modo treino</h2>
@@ -97,7 +97,7 @@ small.note{color:#9fb6dd;line-height:1.4;display:block;margin-top:10px}
 <p>Guardamos apenas o necessário, com acesso restrito às pessoas autorizadas da Editora, e adotamos medidas razoáveis para proteger as informações contra acesso indevido, perda ou alteração. Nenhum sistema é 100% inviolável; se houver incidente relevante, avisaremos conforme manda a LGPD.</p>
 <h3>Termos de uso</h3>
 <p>O conteúdo é material de estudo gratuito. As questões reais são de provas já aplicadas pelas organizadoras, com gabarito oficial da época, e as de treino são inéditas e rotuladas como treino; a lei e os editais podem mudar, então confira sempre a regra atual. Não prometemos aprovação em concurso. É proibido copiar o aplicativo para vender como se fosse seu. Ao usar, você concorda com estes termos e com esta política.</p>
-<p>Contato da Editora para assuntos de privacidade: use os canais oficiais da loja da Editora Cesar Independente.</p>
+<p>Contagem de acessos: o app mostra apenas um número total e agregado de visitas. Para isso, um serviço externo de contagem recebe a solicitação técnica da visita (como o endereço IP, necessário para qualquer conexão na internet), sem nome, e-mail ou identificação de quem acessou.</p> <p>Contato da Editora para assuntos de privacidade: use os canais oficiais da loja da Editora Cesar Independente.</p>
 </div>
 </footer>
 </div>
@@ -151,4 +151,24 @@ iBtn&&iBtn.addEventListener('click',async()=>{if(!deferredInstall)return;deferre
 window.addEventListener('appinstalled',()=>{iWrap.style.display='none';iHint.style.display='block';iHint.textContent='✅ App instalado! Procure o ícone da Editora na tela inicial do seu celular.'});
 if(!standalone&&/iphone|ipad|ipod/i.test(navigator.userAgent)){iHint.style.display='block';iHint.innerHTML='📲 Para instalar: toque em <b>Compartilhar</b> e depois em <b>“Adicionar à Tela de Início”</b>.'}
 else if(!standalone&&/android/i.test(navigator.userAgent)){setTimeout(()=>{if(!deferredInstall){iHint.style.display='block';iHint.innerHTML='📲 Para instalar: toque no menu <b>⋮</b> do navegador e depois em <b>“Instalar app”</b> ou <b>“Adicionar à tela inicial”</b>.'}},2500)}
-</script><!-- app-editora-v6-260questoes-petrobras --></body></html>
+</script><!-- app-editora-v7-260questoes-contador-acessos --><script>
+(function(){
+  var el=document.getElementById('accessCounter'),num=document.getElementById('accessCount');
+  if(!el||!num)return;
+  var counted=false;
+  try{counted=sessionStorage.getItem('editoraAppAccessCounted')==='1'}catch(e){}
+  var action=counted?'get':'hit';
+  var ctrl=('AbortController' in window)?new AbortController():null;
+  var timer=ctrl?setTimeout(function(){ctrl.abort()},5000):null;
+  fetch('https://abacus.jasoncameron.dev/'+action+'/editoracesarindependente-app-estudos/acessos',{cache:'no-store',signal:ctrl?ctrl.signal:undefined})
+    .then(function(r){if(!r.ok)throw new Error('counter');return r.json()})
+    .then(function(d){
+      if(timer)clearTimeout(timer);
+      if(typeof d.value!=='number')throw new Error('counter');
+      try{sessionStorage.setItem('editoraAppAccessCounted','1')}catch(e){}
+      num.textContent=d.value.toLocaleString('pt-BR');
+      el.style.display='block';
+    })
+    .catch(function(){if(timer)clearTimeout(timer);el.style.display='none'});
+})();
+</script></body></html>
