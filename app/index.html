@@ -123,4 +123,4 @@ iBtn&&iBtn.addEventListener('click',async()=>{if(!deferredInstall)return;deferre
 window.addEventListener('appinstalled',()=>{iWrap.style.display='none';iHint.style.display='block';iHint.textContent='✅ App instalado! Procure o ícone da Editora na tela inicial do seu celular.'});
 if(!standalone&&/iphone|ipad|ipod/i.test(navigator.userAgent)){iHint.style.display='block';iHint.innerHTML='📲 Para instalar: toque em <b>Compartilhar</b> e depois em <b>“Adicionar à Tela de Início”</b>.'}
 else if(!standalone&&/android/i.test(navigator.userAgent)){setTimeout(()=>{if(!deferredInstall){iHint.style.display='block';iHint.innerHTML='📲 Para instalar: toque no menu <b>⋮</b> do navegador e depois em <b>“Instalar app”</b> ou <b>“Adicionar à tela inicial”</b>.'}},2500)}
-</script></body></html>
+</script><!-- app-editora-v4 --></body></html>
