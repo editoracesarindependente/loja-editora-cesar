@@ -45,6 +45,17 @@ p.original{font-size:20px;line-height:1.9;text-align:left;background:#fbf6ea;
 .navcap{display:flex;justify-content:space-between;gap:8px;margin-top:24px;flex-wrap:wrap}
 .navcap a{background:#4a0e24;color:#f3e2b3;text-decoration:none;border-radius:8px;
  padding:12px 14px;font-weight:bold;min-height:48px}
+.destaque-card{border:2px solid #b8860b;border-radius:12px;overflow:hidden;margin:22px 0;background:#fff}
+.destaque-card h3{background:#4a0e24;color:#fff;margin:0;padding:12px 14px;font-size:16px;line-height:1.35}
+.destaque-card p{padding:0 14px}
+.palavra-original{background:#fff3b0;font-size:32px;line-height:1.5;font-weight:bold;color:#3a0a1e;
+ padding:12px 14px!important;margin:0;text-align:left;overflow-wrap:anywhere}
+.palavra-original[dir=rtl]{text-align:right}
+.translit{color:#4a0e24;font-weight:bold;margin-top:10px}
+.rotulo-erro{color:#8b0000;font-weight:bold;margin-bottom:2px}
+.traducao-errada{background:#fde8e8;color:#8b0000;padding:10px 14px!important}
+.rotulo-correta{color:#14532d;font-weight:bold;margin-bottom:2px}
+.traducao-correta{background:#e6f4ea;color:#14532d;padding:10px 14px!important}
 footer{text-align:center;color:#4a0e24;padding:24px 12px 40px;font-size:15px}
 @media(min-width:900px){#menu.aberto{box-shadow:none}main.empurrado{margin-left:360px}}
 </style>
@@ -73,10 +84,13 @@ footer{text-align:center;color:#4a0e24;padding:24px 12px 40px;font-size:15px}
 <a href="#cap12">12. Perguntas que desmontam — guia de debate</a>
 <a href="#glossario">Apêndice de termos — glossário rápido</a>
 <a href="#cap13">13. “A palavra não existe, mas a prática existe” — o novo argumento, desmontado</a>
+<a href="#cap14">14. Preparação para o debate — perguntas estratégicas para desmontar a homofobia</a>
+<a href="#cap15">15. Leis e direitos no Brasil — Constituição e proteção da comunidade LGBTQIPN+</a>
 <a href="#resumo-debate">Apêndice — Resumo de debate ponto a ponto</a>
 <a href="#apendice-a">Apêndice A — Todos os textos bíblicos relacionados, na íntegra, no original</a>
 <a href="#apendice-b">Apêndice B — Textos, traduções e interpretação em contexto</a>
 <a href="#apendice-c">Apêndice C — Consequências práticas das falsas interpretações: Brasil e mundo</a>
+<a href="#apendice-d">Apêndice D — Palavras destacadas: a tradução errada, a tradução correta e o comentário</a>
 <a href="#referencias">Referências Bibliográficas</a>
 </nav>
 <main id="conteudo">
@@ -105,11 +119,14 @@ footer{text-align:center;color:#4a0e24;padding:24px 12px 40px;font-size:15px}
 <a class="botao" href="#cap12"><span>12. Perguntas que desmontam — guia de debate</span><span class="pg">20 ›</span></a>
 <a class="botao" href="#glossario"><span>Apêndice de termos — glossário rápido</span><span class="pg">21 ›</span></a>
 <a class="botao" href="#cap13"><span>13. “A palavra não existe, mas a prática existe” — o novo argumento, desmontado</span><span class="pg">22 ›</span></a>
-<a class="botao" href="#resumo-debate"><span>Apêndice — Resumo de debate ponto a ponto</span><span class="pg">26 ›</span></a>
-<a class="botao" href="#apendice-a"><span>Apêndice A — Todos os textos bíblicos relacionados, na íntegra, no original</span><span class="pg">27 ›</span></a>
-<a class="botao" href="#apendice-b"><span>Apêndice B — Textos, traduções e interpretação em contexto</span><span class="pg">41 ›</span></a>
-<a class="botao" href="#apendice-c"><span>Apêndice C — Consequências práticas das falsas interpretações: Brasil e mundo</span><span class="pg">59 ›</span></a>
-<a class="botao" href="#referencias"><span>Referências Bibliográficas</span><span class="pg">60 ›</span></a>
+<a class="botao" href="#cap14"><span>14. Preparação para o debate — perguntas estratégicas para desmontar a homofobia</span><span class="pg">27 ›</span></a>
+<a class="botao" href="#cap15"><span>15. Leis e direitos no Brasil — Constituição e proteção da comunidade LGBTQIPN+</span><span class="pg">33 ›</span></a>
+<a class="botao" href="#resumo-debate"><span>Apêndice — Resumo de debate ponto a ponto</span><span class="pg">37 ›</span></a>
+<a class="botao" href="#apendice-a"><span>Apêndice A — Todos os textos bíblicos relacionados, na íntegra, no original</span><span class="pg">38 ›</span></a>
+<a class="botao" href="#apendice-b"><span>Apêndice B — Textos, traduções e interpretação em contexto</span><span class="pg">52 ›</span></a>
+<a class="botao" href="#apendice-c"><span>Apêndice C — Consequências práticas das falsas interpretações: Brasil e mundo</span><span class="pg">70 ›</span></a>
+<a class="botao" href="#apendice-d"><span>Apêndice D — Palavras destacadas: a tradução errada, a tradução correta e o comentário</span><span class="pg">72 ›</span></a>
+<a class="botao" href="#referencias"><span>Referências Bibliográficas</span><span class="pg">78 ›</span></a>
   </section>
   
 <section id="biografia" class="capitulo">
@@ -128,6 +145,7 @@ footer{text-align:center;color:#4a0e24;padding:24px 12px 40px;font-size:15px}
   <h2>Apresentação — o que esta edição ampliada faz</h2>
   <p class="pagref">Página 5 do PDF</p>
   <p>Este livro nasceu de uma pergunta simples e incômoda: onde, exatamente, a Bíblia descreve um casal homoafetivo? Não um ato isolado, não uma violência, não uma lista de vícios, não um ritual antigo — um casal: duas pessoas do mesmo sexo, adultas, livres, em relação consensual, recíproca, pública e estável, como o mundo contemporâneo conhece. A resposta honesta, depois de percorrer o texto inteiro, é uma só: em lugar nenhum.</p>
+<p>Posicionamento, sem disfarce: este livro foi feito para ser uma arma de argumentação contra a homofobia — a homofobia de cristãos tradicionais que usam a Bíblia como chicote e a de qualquer homofóbico, religioso ou não, que precise de um verso para justificar humilhação, expulsão de casa, exclusão da igreja, violência ou lei discriminatória. Não é livro neutro nem de meio-termo: é instrumento de defesa da dignidade de pessoas e famílias reais. A arma aqui é a palavra conferida no original: cada pergunta, cada data e cada página citada servem para tirar do homofóbico o escudo que ele mais usa — a frase “a Bíblia condena” — e obrigá-lo a mostrar, no texto, onde está o casal que ele condena. Não atacamos a fé de ninguém; atacamos o argumento falso e a violência que ele autoriza. Quem quiser crer, creia; quem quiser condenar gente com tradução projetada, vai ter de atravessar este livro primeiro.</p>
 <p>Esta edição ampliada mantém a tese original e a alimenta com mais argumentos, mais história e mais vozes acadêmicas reconhecidas. Cada autor citado é nomeado com sua obra e seu ano. Quando há trecho literal, ele é curto e documentado; nos demais casos, trata-se de paráfrase fiel, identificada como tal. Nada de citação inventada: num debate, uma citação falsa derruba dez argumentos verdadeiros.</p>
 <p>Também fazemos o que o tradicionalismo raramente faz: apresentamos o contraponto forte. Robert A. J. Gagnon, em The Bible and Homosexual Practice (2001), defende a leitura tradicional com erudição. Bernadette Brooten, Martti Nissinen e William Loader — autores que não são fundamentalistas — reconhecem que Paulo provavelmente reprovaria atos homoeróticos que conhecia. Esconder isso enfraqueceria o livro. A tese aqui não depende de fingir consenso: depende de três fatos verificáveis. Primeiro, a palavra “homossexual” não existe nos textos originais. Segundo, nenhum casal homoafetivo é descrito. Terceiro, a categoria moderna de orientação sexual e de homoafetividade conjugal não pertence ao horizonte dos autores bíblicos. Quem quiser condenar o casal moderno com a Bíblia terá de atravessar essas três pontes — e mostrar como.</p>
   <nav class="navcap">
@@ -357,8 +375,64 @@ footer{text-align:center;color:#4a0e24;padding:24px 12px 40px;font-size:15px}
 <p>Na tradução, Dale B. Martin já tinha mostrado o mecanismo em “Arsenokoites and Malakos: Meanings and Consequences”, em Biblical Ethics and Homosexuality (Westminster John Knox, 1996, pp. 117–136): em paráfrase, as interpretações de arsenokoites e malakos como condenação da homossexualidade moderna foram movidas mais por interesses ideológicos de marginalizar gays e lésbicas do que pelas exigências da crítica histórica; e a mudança de tradução no século XX introduziu a linguagem da psicologia e da “normalidade” onde antes havia descrições de atos. O contraponto forte continua sendo Robert A. J. Gagnon, em The Bible and Homosexual Practice (Abingdon, 2001): na p. 312, lê malakoi como parceiros passivos; na p. 325, sustenta que arsenokoitai designa também o parceiro ativo adulto, não só pederastia. Conceda-se a Gagnon o máximo filológico: atos entre homens reprovados no horizonte de Paulo. Ainda faltam a palavra “homossexual”, a orientação, o casal igualitário e a prova de que a lógica da reprovação — excesso, assimetria, idolatria, pureza, procriação — alcança a fidelidade homoafetiva de hoje. Gagnon prova ato; o sermão precisa provar casal. Não prova.</p>
 <p>O teste de consistência fecha a questão. Se “a prática existe na Bíblia e foi reprovada em algum contexto, logo está condenada em todos”, então a mesma regra condena para sempre tudo o que foi reprovado em algum contexto e absolve tudo o que foi tolerado em algum contexto — inclusive escravidão regulada, poligamia patriarcal e submissão da mulher, que a própria tradição cristã já abandonou como norma. Ninguém aplica a regra assim, porque todo mundo sabe, na prática, que contexto, lógica moral e realidade nova importam. A única exceção é o casal homoafetivo. Exceção sem critério declarado tem nome: preconceito procurando verso.</p>
 <p>No debate, responda em quatro frases. Primeira: “A prática existia — e também existia adultério heterossexual; nem por isso você condena o casamento.” Segunda: “Mostra onde o texto descreve orientação ou casal homoafetivo; ato antigo não é identidade moderna — Foucault, p. 43; Halperin, p. 17.” Terceira: “Qual é a lógica moral da proibição e ela alcança</p>
+<p>fidelidade entre iguais? Brownson, p. 273; Brooten, p. 216; Loader, pp. 323–324 e 332.” Quarta: “Isso que você citou é tradução do original ou interpretação posterior de rabinos e pregadores? Mishkav zakhur é termo rabínico; a Torá proíbe um ato específico — Dorff, Nevins e Reisner, 2006, seção III.” Quem não atravessa essas quatro perguntas não desmontou este livro: apenas repetiu, com palavras novas, a universalização antiga. Sem descrição, sem condenação. Sem lógica moral que alcance o casal, sem universalização. Sem original, sem autoridade.</p>
   <nav class="navcap">
     <a href="#glossario">← Anterior</a>
+    <a href="#sumario">Sumário</a>
+    <a href="#cap14">Próximo →</a>
+  </nav>
+</section>
+<section id="cap14" class="capitulo">
+  <p class="voltar"><a href="#sumario">← Voltar ao sumário</a></p>
+  <h2>14. Preparação para o debate — perguntas estratégicas para desmontar a homofobia</h2>
+  <p class="pagref">Página 27 do PDF</p>
+  <p>Este capítulo é o manual de combate deste livro. Posicionamento claro: ele foi feito para preparar homossexuais, famílias homoafetivas e aliados para enfrentar, com inteligência racional, o cristão tradicional homofóbico e qualquer homofóbico que use a Bíblia como escudo. Não ensinamos trapaça, grito nem humilhação de pessoas: ensinamos a desmontar o argumento falso até o oponente ficar sem resposta honesta — ou ter de confessar que a condenação dele não está no texto, está no preconceito. A melhor arma contra a homofobia religiosa não é outro grito: é a pergunta certa, na ordem certa, com o original na mão.</p>
+<p>A regra de ouro vem da dialética antiga. Sócrates, nos diálogos de Platão, não vencia com discurso longo: fazia perguntas curtas até a tese do interlocutor contradizer as próprias concessões dele — o elenchus, a refutação por dentro. Aristóteles sistematizou isso nos Tópicos e nas Refutações Sofísticas: o questionador extrai uma tese clara, obtém concessões pequenas e mostra que, juntas, elas derrubam a tese; e catalogou as falácias de linguagem — ambiguidade, homonímia, tomar em sentido absoluto o que foi dito em sentido relativo, ignorar a questão (ignoratio elenchi) e petição de princípio, isto é, pressupor o que se devia provar. É exatamente o mapa do sermão homofóbico: palavra ambígua, verso fora de contexto, conclusão pressuposta. Quem conhece o mapa não cai nele.</p>
+<p>Arthur Schopenhauer, em Eristische Dialektik — Die Kunst, Recht zu behalten (Dialética Erística — A arte de ter razão), escrito por volta de 1830–1831 e publicado postumamente em 1864, catalogou 38 estratagemas de quem quer vencer a discussão tenha ou não razão. Usamos Schopenhauer ao contrário do trapaceiro: como detector de golpes. Os golpes que mais aparecem contra o casal homoafetivo são: estratagema 1, a ampliação — esticar a tese do outro até virar absurdo (“vocês querem acabar com a família”); estratagema 2, a homonímia — trocar o sentido de uma palavra (“homossexual” no lugar de malakoi/arsenokoitai; “sodomita” no lugar de qadesh); estratagema 3, tomar como absoluto o que é relativo (um verso de Levítico virando lei eterna, os vizinhos virando cultura); estratagema 6, postular o que se devia provar (“a Bíblia condena, logo esse verso condena”); estratagema 12, a denominação favorável (“abominação”, “contra a natureza” como rótulos que já decidem); estratagema 18, interromper e desviar; estratagema 29, a diversão — trocar de assunto quando o texto aperta; estratagema 30, apelar à autoridade em vez da razão (“meu pastor disse”); estratagema 32, enfiar a tese numa categoria</p>
+<p>odiosa (“isso é ideologia, é do diabo”); e estratagema 38, o último recurso de quem perdeu: tornar-se pessoal, insultante e grosseiro. Nomear o golpe, com calma, já é metade da vitória: “Isso é homonímia, estratagema 2 de Schopenhauer: você trocou a palavra do original pela palavra de 1946.”</p>
+<p>Estratégia racional, em sete movimentos. Primeiro, fixe a tese do oponente numa frase: “Você afirma que a Bíblia condena o casal homoafetivo adulto, livre, consensual e fiel — é isso?” Sem tese fixa, ele foge. Segundo, ponha o ônus da prova em quem condena: quem acusa mostra o texto; ausência de descrição não se preenche com sermão. Terceiro, conceda o óbvio para tirar o chão dele: atos antigos existiram, Paulo provavelmente reprovaria atos que conhecia (Nissinen, 1998, pp. 109–112) — conceder o ato não entrega o casal. Quarto, exija o original: palavra hebraica ou grega, tradução literal, contexto, autor e época (Apêndices A, B e D). Quinto, aplique o teste de consistência: o critério dele vale para heterossexuais, para Levítico inteiro, para escravidão e poligamia? Sexto, faça o dilema: ou o verso é literal e eterno para tudo, inclusive pena de morte e tecido misto, ou há mediação histórica — e então ele deve apresentar o critério da mediação. Sétimo, feche com a frase decorada e pare: quem explica demais depois de vencer devolve o fôlego ao oponente.</p>
+<p>Perguntas de abertura, para travar a fuga. 1) “Mostra um texto com um casal homoafetivo consensual sendo condenado. Um só.” Se ele citar ato, violência ou lista de vícios, responda: “Isso não é casal; minha pergunta continua de pé.” 2) “Qual palavra no original, em hebraico ou grego, significa homossexual — e em que ano ela foi criada?” Resposta honesta: nenhuma; 1868; numa Bíblia, 1946. 3) “Você está condenando violência e exploração — com o que concordamos — ou um casal fiel? Se é o casal, onde o texto fala dele?” 4) “Seu critério vale igual para heterossexuais? A Bíblia condena adultério e prostituição; por que isso não condena o casamento entre homem e mulher?” 5) “Isso que você citou é tradução do original ou interpretação posterior? Mostra a palavra.” Cada pergunta tem uma função: a primeira exige o objeto que não existe; a segunda expõe o anacronismo; a terceira separa crime de afeto; a quarta cobra consistência; a quinta separa texto de tradição.</p>
+<p>Perguntas sobre palavra e tradução, com o Apêndice D na mão. 6) “Em Deuteronômio 23:17, a palavra é qadesh, consagrado a culto: onde está Sodoma no hebraico?” Não está: “sodomita” é inserção do tradutor. 7) “Malakoi significa ‘moles’ e descreve roupa fina em Mateus 11:8: como vira orientação sexual?” 8) “Arsenokoitai já foi ‘abusadores de meninos’ em Lutero (1534), ‘sodomitas’ na Almeida antiga e ‘homosexuals’ só em 1946, com recuo</p>
+<p>em 1971: se o sentido fosse óbvio, por que quinhentos anos de opções?” 9) “Em Judas 7, sarkos heteras é ‘carne diferente’: diferente é igual ou é o oposto de igual?” 10) “Você aceita a tradução quando ela corrige o sermão, ou só quando ela o confirma?” A dificuldade do oponente é documental: ele precisa defender que a palavra moderna estava no texto antigo, e ela não estava.</p>
+<p>Perguntas sobre Sodoma, Levítico e Deuteronômio. 11) “Ezequiel 16:49 define o pecado de Sodoma como soberba e abandono do pobre: por que você ignora a definição da própria Bíblia?” 12) “Juízes 19 usa o mesmo verbo ‘conhecer’ consumado contra uma mulher: isso condena a heterossexualidade ou condena a violência?” 13) “Você aplica Levítico inteiro — tecido misto, barba, tatuagem, pena de morte de Levítico 20:13 — ou só o verso útil? Qual é o critério, declarado antes?” 14) “To&#x27;evah também marca comida em Deuteronômio 14:3: a palavra, sozinha, torna um verso eterno?” 15) “Milgrom, o grande comentarista de Levítico (2000, pp. 1567–1569), lê a norma em sistema de procriação e fronteira de Israel, e Brownson (2013, p. 273) diz que essa lógica não se aplica a casais cristãos comprometidos de hoje: qual é a sua lógica moral, e ela alcança a fidelidade entre iguais?” Sem critério, o oponente confessa seletividade; com critério, ele terá de defendê-lo — e é aí que o argumento dele costuma cair.</p>
+<p>Perguntas sobre criação, Jesus e afeto honrado. 16) “Gênesis 1:27 descreve macho e fêmea: onde está a proibição, a lista de uniões condenadas?” Descrição não é proibição. 17) “O mesmo Gênesis narra poligamia e concubinas sem condenação: isso vira norma eterna também?” 18) “Jesus falou alguma vez de relações entre pessoas do mesmo sexo?” Não falou; e acolheu eunucos ‘que assim nasceram’ (Mt 19:12). 19) “Mateus 19 é resposta sobre divórcio: por que você transforma resposta a uma pergunta em condenação de quem não estava na conversa?” 20) “Davi e Jônatas, Rute e Noemi: afeto intenso, público e fiel entre pessoas do mesmo sexo narrado com honra (1Sm 18:1,3; 2Sm 1:26; Rt 1:16-17). Se amor entre pessoas do mesmo sexo fosse, em si, abominação, por que a narrativa celebra?” Não afirmamos relação sexual nesses textos — especulação enfraquece; afirmamos o que está escrito: amor e aliança honrados, sem vergonha.</p>
+<p>Perguntas sobre Paulo e as cartas tardias. 21) “Romanos 1 fala de idolatria, troca e excesso, e Romanos 2:1 volta-se contra quem julga: por que seu sermão para no capítulo 1?” 22) “Paulo escreve ‘fêmeas e machos’ e ‘contra a natureza’, sem a palavra homossexual: onde está o casal fiel nessa descrição?” 23) “Loader (2012, pp. 323–324) mostra que Paulo pressupunha pessoas que julgava heterossexuais, e na p. 332 diz que traduzir</p>
+<p>malakoi/arsenokoitai por ‘homossexual’ é inapropriado: você está aplicando juízo sobre excesso a quem não vive em excesso?” 24) “Brooten (1996, p. 216): Paulo chamou relações entre mulheres de ‘contra a natureza’ partilhando a visão de que mulher é passiva por natureza. Você defende também essa antropologia — ou só a conclusão?” 25) “Na lista de 1 Coríntios 6, os termos disputados estão entre idolatria, adultério, roubo, avareza e, em 1 Timóteo 1:10, tráfico de pessoas: por que você lê dois itens e pula os outros?” A força aqui é não negar Paulo: é mostrar que, mesmo concedendo a reprovação antiga de atos, faltam palavra, orientação, casal e lógica que alcance a fidelidade de hoje.</p>
+<p>Perguntas contra o novo argumento — “a palavra não existe, mas a prática existe”. 26) “A prática de adultério heterossexual também existia e foi condenada: isso condena o casamento?” 27) “Ato antigo é identidade moderna? Foucault, História da Sexualidade I, p. 43: o sodomita era aberração temporária, o homossexual tornou-se uma espécie; Halperin (1990, p. 17) ressalva que o moderno é a pessoa definida pela escolha do objeto sexual.” 28) “Qual dos quatro saltos você provou: ato para todos os atos, ato para identidade, papel assimétrico para casal igualitário, contexto para lei eterna?” (Capítulo 13). 29) “Mishkav zakhur é termo rabínico, não frase da Torá; Dorff, Nevins e Reisner (2006, seção III) reconhecem que a Torá proíbe explicitamente um ato e o restante é construção posterior: isso é tradução ou interpretação?” 30) “Você invoca os rabinos só aqui, mas não guarda sábado, cashrut nem a halachá inteira: é respeito à tradição judaica ou uso instrumental dela?” Quem universaliza sem provar os saltos está fazendo exatamente o estratagema 1 e o estratagema 3 de Schopenhauer: ampliar e absolutizar.</p>
+<p>Perguntas de consistência, história e consequência. 31) “Se ‘foi reprovado em algum contexto, logo é condenado em todos’, você condena para sempre tudo o que foi reprovado e absolve escravidão regulada e poligamia patriarcal?” 32) “A palavra ‘sodomia’ é medieval, ‘homossexual’ é de 1868 e entrou na Bíblia em 1946: como a tradição ‘sempre ensinou assim’?” 33) “Você sabe o custo prático dessa leitura — fogueira nas Ordenações, Inquisição na Bahia em 1591, Parágrafo 175 nazista, criminalização hoje em dezenas de países (Apêndice C)? Você defende também a herança, ou só o verso?” 34) “No Brasil, união homoafetiva é família desde o STF em 2011 (ADI 4277/ADPF 132) e homofobia é crime de racismo desde 2019 (ADO 26/MI 4733): sua liberdade de crer inclui o direito de discriminar civilmente?” 35) “Se amanhã seu filho, sua filha ou você se descobrir homossexual, sua teologia oferece casa ou expulsão?” A última pergunta não é golpe baixo: é o teste moral do argumento. Doutrina que só funciona enquanto o alvo é o outro ainda não foi</p>
+<p>pensada até o fim.</p>
+<p>Se o oponente responder com Gagnon, não fuja: conceda e vire. “Gagnon (2001, pp. 312 e 325) é o contraponto forte e sustenta reprovação de atos entre homens no horizonte de Paulo. Concedo o máximo filológico. Agora mostra, em Gagnon ou fora dele, a palavra ‘homossexual’ no original, a orientação como categoria e o casal igualitário descrito.” Ele não mostra, porque não há. Se responder “é contra a natureza”, pergunte pela natureza em 1 Coríntios 11:14 (cabelo), por óculos, cirurgia e celibato: “Natureza é seu critério sempre, ou só contra este grupo?” Se responder “amo o pecador, odeio o pecado”, pergunte: “Se o ‘pecado’ é amar com fidelidade, você está pedindo que a pessoa deixe de ser quem é para ser amada? Isso é amor com discordância ou condição de desaparecimento?” Se responder com autoridade (“meu pastor, minha igreja”), nomeie o estratagema 30 de Schopenhauer e volte ao texto: “Autoridade não é tradução: mostra a palavra.” Se ele gritar, insultar ou trocar de assunto, nomeie com calma — estratagemas 8, 18, 29 e 38 — e repita a pergunta inicial, sem elevar a voz. Quem perde a calma em público perde a plateia, mesmo tendo o verso.</p>
+<p>Armadilhas que você deve evitar, porque honestidade é a nossa superioridade. Não afirme consenso acadêmico onde há disputa: Brooten, Nissinen e Loader reconhecem reprovação antiga de atos, e esconder isso entrega munição ao oponente. Não diga que Paulo aprovava casais homoafetivos: ele não conhecia a categoria. Não invente citação, página ou tradução: uma citação falsa derruba dez argumentos verdadeiros. Não transforme Davi e Jônatas em prova de relação sexual: o texto prova afeto honrado, e isso basta. Não use Boswell como prova de casamento gay medieval: as teses ousadas dele foram contestadas, e este livro não depende delas. Não confunda os graus do erro: inserção demonstrável (qadesh, sarkos heteras), projeção de categoria moderna (malakoi, arsenokoitai), interpretação falsa (Romanos 1 sem contexto) e seletividade (Levítico) são coisas distintas — distingui-las torna o argumento inderrubável, confundi-las o enfraquece. E não ensine nem pratique os estratagemas desonestos de Schopenhauer: nós os nomeamos para desarmar, não para usar. Quem defende a verdade não precisa trapacear; quem precisa trapacear já confessou que a verdade não está do lado dele.</p>
+<p>Roteiro de trinta segundos, para entrevista, rede social ou conversa de família: “Mostra um texto com um casal homoafetivo consensual condenado. Não há. A palavra ‘homossexual’ nasceu em 1868 e entrou numa tradução bíblica em 1946; no original há violência em Sodoma, pureza e seletividade em Levítico, idolatria e excesso em Romanos 1 — com Romanos 2:1 contra quem julga — e duas palavras gregas disputadas em Coríntios. Jesus nunca</p>
+<p>falou disso. Sem descrição, sem condenação; sem contexto, sem universalização; sem categoria antiga, sem equivalência moderna.” Roteiro de dois minutos: acrescente qadesh virado “sodomita”, sarkos heteras como “carne diferente”, Ezequiel 16:49 definindo Sodoma, o teste de consistência com adultério e casamento, e feche com o custo histórico e o direito brasileiro: família reconhecida em 2011, homofobia crime em 2019. Depois pare. Silêncio depois da pergunta certa é parte da estratégia: deixe o oponente preencher o vazio com a ausência de prova dele.</p>
+<p>Fecho do capítulo, para decorar e repetir sem medo: a Bíblia não fala de casais homoafetivos; quem fala é a tradição, a tradução projetada e o preconceito. Nosso combate não é contra a fé de ninguém: é contra a homofobia que se veste de Bíblia para humilhar, expulsar e matar. Contra ela, este livro é arma de precisão — original na mão, autor com obra e página, pergunta curta e critério igual para todos. Sem descrição, sem condenação. Sem original, sem autoridade. Sem consistência, sem moral. E sem amor ao próximo, sem evangelho.</p>
+  <nav class="navcap">
+    <a href="#cap13">← Anterior</a>
+    <a href="#sumario">Sumário</a>
+    <a href="#cap15">Próximo →</a>
+  </nav>
+</section>
+<section id="cap15" class="capitulo">
+  <p class="voltar"><a href="#sumario">← Voltar ao sumário</a></p>
+  <h2>15. Leis e direitos no Brasil — Constituição e proteção da comunidade LGBTQIPN+</h2>
+  <p class="pagref">Página 33 do PDF</p>
+  <p>Este capítulo é o escudo jurídico deste livro: lei, artigo e comentário curto, para o leitor saber o que o Brasil já reconhece e onde a homofobia esbarra na Constituição. Aviso honesto: isto é material de estudo e debate, não substitui advogado, Defensoria Pública ou Ministério Público num caso concreto. E uma precisão de método: no Brasil, grande parte dos direitos LGBTQIPN+ não veio de lei específica do Congresso, mas da Constituição lida pelo Supremo Tribunal Federal (STF), pelo Superior Tribunal de Justiça (STJ) e pelo Conselho Nacional de Justiça (CNJ). Isso não os torna favores: decisão do STF com efeito vinculante e resolução do CNJ obrigam cartório, órgão público e particular. Quem diz “não há lei, logo não há direito” ignora como o Direito brasileiro funciona.</p>
+<p>Constituição Federal, art. 1º, III — dignidade da pessoa humana como fundamento da República. Comentário: é a cláusula-mãe de todas as decisões aqui citadas; ninguém precisa pedir licença para existir com dignidade. Art. 3º, IV — objetivo da República: promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação. Comentário: a lista é aberta (“quaisquer outras”), e foi com ela que o STF leu orientação sexual e identidade de gênero dentro da Constituição. Art. 5º, caput — todos são iguais perante a lei, sem distinção de qualquer natureza. Comentário: igualdade não é tratar todo mundo igual no papel e excluir na prática; é proibição de distinção sem justificativa constitucional.</p>
+<p>Constituição, art. 5º, X — inviolabilidade da intimidade, da vida privada, da honra e da imagem, com indenização por dano material ou moral. Comentário: expor, perseguir ou humilhar alguém por sua orientação sexual atinge honra e vida privada e gera reparação. Art. 5º, XLI — a lei punirá qualquer discriminação atentatória dos direitos e liberdades fundamentais. Comentário: é mandado constitucional de criminalização que o Congresso não cumpriu para a homofobia — omissão reconhecida pelo STF em 2019. Art. 5º, XLII — racismo é crime inafiançável e imprescritível. Comentário: foi nesse tipo penal, pela Lei 7.716/1989, que o STF enquadrou homofobia e transfobia até que o Congresso legisle (ADO 26 e MI 4733, 13 de junho de 2019); em 2023, o STF esclareceu que ofensa dirigida a uma pessoa por orientação sexual ou identidade de gênero também configura injúria racial.</p>
+<p>Constituição, art. 5º, VI e VIII — liberdade de consciência, crença e culto, e ninguém será privado de direitos por motivo de crença religiosa ou convicção filosófica ou política. Comentário, nos dois sentidos: o cristão tradicional tem</p>
+<p>direito de crer e pregar sua doutrina; não tem direito de transformar crença em discriminação civil, violência ou discurso de ódio. O próprio STF, ao criminalizar a homofobia, ressalvou a liberdade religiosa que não configure discurso de ódio. Fé é protegida; homofobia não é fé, é conduta contra pessoa. Art. 7º, XXX — proibição de diferença de salários, exercício de funções e critério de admissão por motivo de sexo, idade, cor ou estado civil. Comentário: somado ao art. 3º, IV, sustenta a proibição de discriminação no trabalho por orientação sexual e identidade de gênero.</p>
+<p>Constituição, art. 226 — a família, base da sociedade, tem especial proteção do Estado; o § 3º reconhece a união estável entre homem e mulher como entidade familiar. Comentário: foi esse texto que o STF interpretou, em 5 de maio de 2011 (ADI 4277 e ADPF 132), reconhecendo a união estável entre pessoas do mesmo sexo como entidade familiar, com os mesmos direitos e deveres da união heteroafetiva. A leitura vencedora: o art. 226 protege a família fundada no afeto e não pode ser usado para excluir famílias homoafetivas da proteção que ele promete. Art. 227 — dever da família, da sociedade e do Estado assegurar à criança e ao adolescente, com absoluta prioridade, vida, saúde, educação, dignidade, respeito e convivência familiar, a salvo de discriminação e violência. Comentário: é a base para adoção por casais homoafetivos pelo melhor interesse da criança, não pela orientação dos pais.</p>
+<p>Lei 7.716/1989 — define crimes resultantes de preconceito de raça ou cor (Lei do Racismo). Comentário: pelo STF (ADO 26/MI 4733, 2019), condutas homofóbicas e transfóbicas se enquadram nesses tipos penais até lei específica do Congresso; são crimes inafiançáveis e imprescritíveis nos termos do art. 5º, XLII, da Constituição. Na prática: impedir acesso, recusar atendimento, incitar discriminação ou ofender por homofobia pode ser crime, além de gerar indenização civil. Código Penal, art. 140, § 3º — injúria com utilização de elementos referentes a raça, cor, etnia, religião, origem ou condição de pessoa idosa ou com deficiência (injúria racial). Comentário: após o esclarecimento do STF em 2023, ofensa homofóbica dirigida a pessoa determinada é tratada como injúria racial. Ameaça (art. 147), lesão corporal (art. 129) e demais crimes contra a pessoa valem integralmente quando a vítima é LGBTQIPN+; a motivação homofóbica agrava a leitura do fato e deve ser registrada no boletim de ocorrência.</p>
+<p>Código Civil (Lei 10.406/2002), art. 1.511 — o casamento estabelece comunhão plena de vida. Art. 1.723 — união estável como entidade familiar pela convivência pública, contínua e duradoura com objetivo de constituição de família. Comentário: desde 2011, essas normas se aplicam a casais do</p>
+<p>mesmo sexo; casamento e união estável homoafetivos geram regime de bens, alimentos (art. 1.694), herança e sucessão (arts. 1.829 e seguintes), pensão e dependência previdenciária como qualquer casal. Resolução CNJ 175/2013 — cartórios de todo o país são proibidos de recusar habilitação, celebração de casamento civil ou conversão de união estável em casamento entre pessoas do mesmo sexo. Comentário: recusa de cartório não é “opinião do tabelião”: é descumprimento de norma do CNJ, reclamável ao juiz corregedor, com processo administrativo. Antes dela, o STJ já admitira casamento homoafetivo (REsp 1.183.378/RS, 2011).</p>
+<p>Estatuto da Criança e do Adolescente (Lei 8.069/1990), art. 42 — podem adotar os maiores de 18 anos, independentemente do estado civil, observados os requisitos legais e o melhor interesse da criança. Comentário: adoção conjunta por casal homoafetivo foi reconhecida pelo STJ (REsp 889.852/RS, 2010) e confirmada na jurisprudência do STF (RE 846.102, 2015): o critério é a capacidade de cuidar, não a orientação dos adotantes. Filhos gerados por reprodução assistida em casal homoafetivo têm registro com dupla maternidade ou dupla paternidade, e cartórios não podem recusar o registro. Constituição, art. 7º, XVIII, e Tema 1.072 do STF (RE 1.211.446, julgado em 13 de março de 2024): a mãe servidora ou trabalhadora não gestante em união homoafetiva tem direito à licença-maternidade; se a companheira já usou o benefício, faz jus a período equivalente ao da licença-paternidade. Comentário: maternidade protegida é a do vínculo e do cuidado, não só a da gestação.</p>
+<p>Lei 9.029/1995, art. 1º — proibida qualquer prática discriminatória e limitativa para acesso à relação de trabalho ou sua manutenção, por motivo de sexo, origem, raça, cor, estado civil, situação familiar, deficiência, reabilitação profissional, idade, entre outros. Comentário: o “entre outros” torna o rol aberto, e a jurisprudência trabalhista alcança discriminação por orientação sexual e identidade de gênero; o art. 4º dá ao empregado dispensado por discriminação a opção entre reintegração com ressarcimento integral ou remuneração em dobro do período de afastamento, além de dano moral. CLT, art. 373-A — veda anúncio de emprego com referência discriminatória e recusar emprego ou promoção por motivo de sexo, idade, cor ou situação familiar. Comentário: seleção, salário, promoção e dispensa não podem usar orientação sexual como critério; guarde provas, mensagens e testemunhas e procure Ministério Público do Trabalho, sindicato ou advogado.</p>
+<p>Saúde: Constituição, arts. 6º e 196 — saúde é direito de todos e dever do Estado, com acesso universal e igualitário. Portaria GM/MS 2.836/2011 —</p>
+<p>Política Nacional de Saúde Integral de Lésbicas, Gays, Bissexuais, Travestis e Transexuais no SUS. Comentário: atendimento sem discriminação, com nome social respeitado, é política pública vigente, não favor do posto de saúde. STF, ADI 5.543 (2020) — inconstitucional restringir doação de sangue por orientação sexual de homens homossexuais e bissexuais. Comentário: o critério legítimo é conduta de risco, não identidade; presumir risco pela orientação viola dignidade e igualdade. Lei 13.709/2018 (LGPD), art. 5º, II — orientação sexual é dado pessoal sensível. Comentário: empresa, escola, igreja ou órgão que coleta, expõe ou vaza esse dado sem base legal responde por isso; ninguém é obrigado a se expor para exercer direito.</p>
+<p>Nome e identidade: Decreto 8.727/2016 — uso do nome social e reconhecimento da identidade de gênero de pessoas travestis e transexuais na administração pública federal. STF, ADI 4.275 e RE 670.422 (2018) — pessoa trans pode alterar prenome e gênero no registro civil sem cirurgia e sem autorização judicial. Provimento CNJ 73/2018 — alteração feita diretamente em cartório, para maiores de 18 anos. Comentário: identidade de gênero é direito da personalidade; documento com nome e gênero autopercebidos é instrumento de vida, trabalho e segurança, não concessão. Estatuto da Juventude (Lei 12.852/2013), art. 17 — jovem tem direito à diversidade e à igualdade, sem discriminação por orientação sexual, entre outros motivos. Comentário: escola e universidade que toleram bullying homofóbico falham num dever legal, não só moral. Lei 11.340/2006 (Maria da Penha), arts. 2º e 5º — proteção a toda mulher contra violência doméstica e familiar. Comentário: a jurisprudência aplica a lei a relações homoafetivas entre mulheres e a mulheres trans, porque o que a lei protege é a mulher em situação de violência no âmbito doméstico, familiar ou de relação íntima de afeto.</p>
+<p>Proteção no mundo, para comparar e não romantizar: segundo dados da ILGA World divulgados no Pride Month de 2026, 65 Estados-membros da ONU ainda criminalizam atos sexuais consensuais entre pessoas do mesmo sexo; em 7 deles a pena de morte é a sanção legalmente prescrita e em outros 5 não há plena certeza jurídica sobre sua aplicação. Comentário: é por isso que debate bíblico não é conversa abstrata: onde a leitura homofóbica vira lei, ela vira prisão e morte; onde a Constituição protege, ela vira família, trabalho e vida. O Brasil está, juridicamente, do lado da proteção — por decisão constitucional, não por unanimidade social. Direito reconhecido precisa ser defendido todos os dias: no cartório, no trabalho, na escola, na igreja e na urna.</p>
+  <nav class="navcap">
+    <a href="#cap14">← Anterior</a>
     <a href="#sumario">Sumário</a>
     <a href="#resumo-debate">Próximo →</a>
   </nav>
@@ -366,8 +440,8 @@ footer{text-align:center;color:#4a0e24;padding:24px 12px 40px;font-size:15px}
 <section id="resumo-debate" class="capitulo">
   <p class="voltar"><a href="#sumario">← Voltar ao sumário</a></p>
   <h2>Apêndice — Resumo de debate ponto a ponto</h2>
-  <p class="pagref">Página 26 do PDF</p>
-  <p>fidelidade entre iguais? Brownson, p. 273; Brooten, p. 216; Loader, pp. 323–324 e 332.” Quarta: “Isso que você citou é tradução do original ou interpretação posterior de rabinos e pregadores? Mishkav zakhur é termo rabínico; a Torá proíbe um ato específico — Dorff, Nevins e Reisner, 2006, seção III.” Quem não atravessa essas quatro perguntas não desmontou este livro: apenas repetiu, com palavras novas, a universalização antiga. Sem descrição, sem condenação. Sem lógica moral que alcance o casal, sem universalização. Sem original, sem autoridade.</p>
+  <p class="pagref">Página 37 do PDF</p>
+  <p>Como usar este capítulo no debate. Se disserem “não existe lei para vocês”, responda com a Constituição: arts. 1º, III; 3º, IV; 5º, caput, X, XLI e XLII — e com as decisões que os aplicaram: família em 2011, casamento em cartório desde 2013, homofobia crime em 2019, sangue em 2020, licença-maternidade em 2024. Se disserem “minha religião me obriga a discriminar”, responda com o art. 5º, VI e VIII, inteiro: crença é protegida, discriminação não é crença. Se disserem “isso é privilégio”, responda: casamento, herança, pensão, adoção, trabalho e saúde são os mesmos direitos dos outros casais — igualdade não é privilégio, é o mínimo constitucional. E feche com a frase deste livro: sem descrição bíblica do casal, sem condenação; com descrição constitucional da dignidade, com proteção. A Bíblia não condena o casal homoafetivo; a Constituição brasileira o protege. Quem ataca os dois lados — texto e Constituição — não está defendendo fé nem lei: está defendendo o preconceito.</p>
 <h3>Apêndice — Resumo de debate ponto a ponto Eles dizem Você responde Pergunta que fecha</h3>
 <p>Sodoma condena Gn 19 = violência; Ez 16:49 = Onde está o casal? soberba e abandono do pobre</p>
 <p>Levítico: Código de Santidade; seletividade Aplica Levítico inteiro? abominação com camarão/tecido</p>
@@ -377,7 +451,7 @@ footer{text-align:center;color:#4a0e24;padding:24px 12px 40px;font-size:15px}
 <p>Homem e mulher Gn descreve criação; Jesus calou Jesus falou disso? sobre o tema</p>
 <p>Fecho para decorar: sem descrição, sem condenação. Sem contexto, sem universalização. Sem categoria antiga, sem equivalência moderna. A palavra é de 1868; a tradução, de 1946; o casal, em lugar nenhum do texto.</p>
   <nav class="navcap">
-    <a href="#cap13">← Anterior</a>
+    <a href="#cap15">← Anterior</a>
     <a href="#sumario">Sumário</a>
     <a href="#apendice-a">Próximo →</a>
   </nav>
@@ -385,7 +459,7 @@ footer{text-align:center;color:#4a0e24;padding:24px 12px 40px;font-size:15px}
 <section id="apendice-a" class="capitulo">
   <p class="voltar"><a href="#sumario">← Voltar ao sumário</a></p>
   <h2>Apêndice A — Todos os textos bíblicos relacionados, na íntegra, no original</h2>
-  <p class="pagref">Página 27 do PDF</p>
+  <p class="pagref">Página 38 do PDF</p>
   <p>Este apêndice cumpre o pedido de conferir tudo na fonte: cada texto invocado no debate — os que dizem respeito ao tema e os que a tradição diz que dizem — transcrito na íntegra no hebraico ou no grego, com tradução literal própria, análise da palavra principal em debate e comparação com as traduções atuais. Hebraico: texto massorético do Códice de Leningrado (Westminster Leningrad Codex, domínio público), lido da direita para a esquerda. Grego: edição crítica corrente (SBLGNT/Nestle-Aland, sem aparato de variantes).</p>
 <p>O resultado da conferência é o mesmo em todas as páginas: não existe a palavra “homossexual” em nenhum original — ela foi cunhada em 1868 e entrou numa tradução bíblica em 1946. Não existe descrição de casal homoafetivo consensual em nenhum texto. Onde traduções antigas dizem “sodomita” (Dt 23:17) ou versões modernas dizem “homossexuais” (1Co 6:9), o original diz outra coisa, e a comparação abaixo mostra exatamente o quê. Fora os textos aqui reunidos, nenhum outro trecho da Bíblia trata do assunto: o restante é silêncio — e silêncio não condena.</p>
 <p class="original">A.1 Gênesis 19:4-11 — Sodoma (hebraico) 19:4 — original: ‫ֶטֶרם ִיְׁשָּכבּו ְוַאְנֵׁשי ָהִעיר ַאְנֵׁשי ְסֹדם ָנַסּבּו ַעל־ַהַּבִית ִמַּנַער ְוַעד־ָזֵקן ָּכל־ָהָעם ִמָּקֶצה׃‬ Tradução literal: Antes de se deitarem, os homens da cidade, os homens de Sodoma, cercaram a casa, do jovem ao velho, todo o povo, de todos os lados.</p>
@@ -496,7 +570,7 @@ footer{text-align:center;color:#4a0e24;padding:24px 12px 40px;font-size:15px}
 <section id="apendice-b" class="capitulo">
   <p class="voltar"><a href="#sumario">← Voltar ao sumário</a></p>
   <h2>Apêndice B — Textos, traduções e interpretação em contexto</h2>
-  <p class="pagref">Página 41 do PDF</p>
+  <p class="pagref">Página 52 do PDF</p>
   <p>Cada bloco apresenta o texto no original, a tradução literal em português, a palavra principal debatida, a tradução tradicional examinada pela crítica e a interpretação com contexto histórico, cultural e religioso da época do texto e do autor textual reconhecido. Assim ninguém precisa confiar no pregador: confere com os olhos, linha por linha.</p>
 <p>Critério de honestidade: nem toda tradução tradicional é falsa no mesmo grau. Há três situações distintas: (1) inserção demonstrável — a palavra traduzida não está no original, como “sodomita” em Dt 23:17 e “homossexuais” em 1Co 6:9 (1946); (2) tradução literal correta com interpretação falsa — como “contra a natureza” em Rm 1 lido sem idolatria, excesso e Rm 2:1; (3) seletividade — Levítico aplicado só no verso útil. Confundir os três enfraquece o argumento; distingui-los o torna inderrubável.</p>
 <h3>A.1 Gênesis 19:4-11 — Sodoma (hebraico) ORIGINAL (hebraico) 19:4</h3>
@@ -719,22 +793,12 @@ footer{text-align:center;color:#4a0e24;padding:24px 12px 40px;font-size:15px}
 <section id="apendice-c" class="capitulo">
   <p class="voltar"><a href="#sumario">← Voltar ao sumário</a></p>
   <h2>Apêndice C — Consequências práticas das falsas interpretações: Brasil e mundo</h2>
-  <p class="pagref">Página 59 do PDF</p>
+  <p class="pagref">Página 70 do PDF</p>
   <p>Tradução falsa não é erro de biblioteca: vira lei, fogueira, prisão, expulsão de casa e terapia de conversão. Quando “sodomita” e depois “homossexual” foram lidos dentro de textos que não contêm essas palavras, a condenação deixou de ser opinião teológica e passou a ser instrumento do Estado e da família. Este apêndice registra o custo prático, com datas verificáveis.</p>
 <p>No Brasil colonial, as Ordenações portuguesas trataram a “sodomia” como pecado-crime: as Ordenações Afonsinas (1446) previam morte na fogueira e corpo reduzido a pó; as Manuelinas (1521) equipararam ao crime de lesa-majestade e acrescentaram confisco de bens; as Filipinas (1603) mantiveram pena de fogo e confisco, incluindo mulheres. A Inquisição atuou no Brasil desde a visitação de 1591 à Bahia — caso documentado de Filipa de Sousa, condenada por sodomia em 1591 — com delação premiada e punição a quem não denunciasse. Só o Código Criminal do Império, de 16 de dezembro de 1830, deixou de tipificar a sodomia: o Brasil descriminalizou cedo no papel, mas a repressão continuou por outras vias — polícia de costumes, internação, perseguição na ditadura militar e violência social — porque a condenação religiosa sobreviveu à lei.</p>
 <p>No mundo, o Buggery Act inglês de 1533 tornou a sodomia crime capital secular, com base declarada em Levítico, e o modelo foi exportado pelas colônias britânicas (como a Seção 377 do Código Penal indiano de 1860). Na Alemanha, o Parágrafo 175 (1871), endurecido pelos nazistas em 1935, levou a cerca de 57 mil condenações entre 1933 e 1945 e milhares de homens a campos de concentração, marcados com o triângulo rosa; a Alemanha Ocidental manteve condenações até 1969 e a revogação total só veio em 1994. Nos Estados Unidos, leis estaduais contra a sodomia só caíram em Lawrence v. Texas (2003). A medicina participou: a homossexualidade foi classificada como doença até a APA retirá-la do DSM em 1973 e a OMS, da CID, em 1990 — período em que “cura” e internação foram legitimadas pelo estigma que a leitura bíblica tradicional alimentava.</p>
 <p>Hoje, dezenas de países ainda criminalizam relações entre pessoas do mesmo sexo, alguns com pena de morte, frequentemente justificando com a mesma leitura projetada dos textos aqui comparados. No Brasil, o caminho inverso também é datado: Maria Berenice Dias cunhou “homoafetividade” em 2000, o STF reconheceu a união homoafetiva como família em 2011 (ADI 4277/ADPF 132) e a homofobia foi equiparada ao racismo pelo STF em 2019 (ADO 26/MI 4733). A lição prática para o debate: quem defende a tradução projetada</p>
-  <nav class="navcap">
-    <a href="#apendice-b">← Anterior</a>
-    <a href="#sumario">Sumário</a>
-    <a href="#referencias">Próximo →</a>
-  </nav>
-</section>
-<section id="referencias" class="capitulo">
-  <p class="voltar"><a href="#sumario">← Voltar ao sumário</a></p>
-  <h2>Referências Bibliográficas</h2>
-  <p class="pagref">Página 60 do PDF</p>
-  <p>defende, queira ou não, a herança de fogueira, prisão e exclusão que ela produziu; quem mostra o original devolve a discussão ao texto — onde o casal não está.</p>
+<p>defende, queira ou não, a herança de fogueira, prisão e exclusão que ela produziu; quem mostra o original devolve a discussão ao texto — onde o casal não está.</p>
 <p>Data Onde Consequência prática</p>
 <p>1446–1603 Portugal/Brasil Ordenações: sodomia = fogueira, confisco, colonial delação</p>
 <p>1533 Inglaterra Buggery Act: morte; modelo exportado às colônias</p>
@@ -746,12 +810,174 @@ footer{text-align:center;color:#4a0e24;padding:24px 12px 40px;font-size:15px}
 <p>2003 EUA Lawrence v. Texas derruba leis de sodomia</p>
 <p>2000 / 2011 Brasil “Homoafetividade” (Dias); STF reconhece família</p>
 <p>Hoje Dezenas de países Criminalização persiste, alguns com pena de morte</p>
+  <nav class="navcap">
+    <a href="#apendice-b">← Anterior</a>
+    <a href="#sumario">Sumário</a>
+    <a href="#apendice-d">Próximo →</a>
+  </nav>
+</section>
+<section id="apendice-d" class="capitulo">
+  <p class="voltar"><a href="#sumario">← Voltar ao sumário</a></p>
+  <h2>Apêndice D — Palavras destacadas: a tradução errada, a tradução correta e o comentário</h2>
+  <p class="pagref">Página 72 do PDF</p>
+  <p>Este apêndice destaca, uma por uma, as palavras do hebraico e do grego que foram traduzidas ou pregadas como “homossexuais/sodomitas” erroneamente. Cada quadro traz a palavra no original em destaque, a tradução errada ou projetada riscada em vermelho, a tradução correta ou literal em verde e o comentário demonstrando o erro.</p>
+<p><b>Critério de honestidade:</b> inserção demonstrável (a palavra traduzida não está no original), projeção (termo antigo e disputado trocado pela categoria moderna), interpretação falsa (tradução literal correta, leitura errada) e seletividade (verso absolutizado sem o sistema a que pertence) são graus distintos — distingui-los torna a crítica inderrubável.</p>
+
+<article class="destaque-card">
+  <h3>DESTAQUE • Deuteronômio 23:17 • INSERÇÃO DEMONSTRÁVEL</h3>
+  <p class="palavra-original" dir="rtl">קָדֵשׁ</p>
+  <p class="translit">qadesh (feminino: קְדֵשָׁה, qedeshah) (hebraico)</p>
+  <p class="rotulo-erro">✗ TRADUÇÃO ERRADA / PROJETADA</p>
+  <p class="traducao-errada"><s>“sodomita” (Almeida antiga; também “sodomite” em traduções inglesas antigas)</s></p>
+  <p class="rotulo-correta">✓ TRADUÇÃO CORRETA / LITERAL</p>
+  <p class="traducao-correta">“consagrado” — pessoa consagrada a culto estrangeiro, em contexto de prostituição cultual; versões modernas corrigem para “prostituto cultual / prostituta cultual”</p>
+  <p><b>Comentário demonstrando o erro:</b> A raiz é q-d-sh, a mesma de “santo/separado”. O versículo seguinte fala de “salário de prostituta” e “preço de cão” trazidos ao santuário: o assunto é culto e prostituição cultual, não Sodoma. Não há nenhuma letra de Sodoma na palavra. Quem lê “sodomita” em Dt 23:17 está lendo o tradutor projetando a condenação sobre o texto — prova documental, não opinião. É o caso mais limpo de tradução falsa de todo o debate.</p>
+</article>
+
+<article class="destaque-card">
+  <h3>DESTAQUE • Levítico 18:22 e 20:13 • PROJEÇÃO</h3>
+  <p class="palavra-original" dir="rtl">מִשְׁכְּבֵי אִשָּׁה</p>
+  <p class="translit">mishkevei ishah (hebraico)</p>
+  <p class="rotulo-erro">✗ TRADUÇÃO ERRADA / PROJETADA</p>
+  <p class="traducao-errada"><s>“homossexual / homossexualismo” (resumo de sermão e de versões parafrásticas, como se fosse o nome de uma identidade)</s></p>
+  <p class="rotulo-correta">✓ TRADUÇÃO CORRETA / LITERAL</p>
+  <p class="traducao-correta">“deitares de mulher”: “com um macho não te deitarás como com os deitar-se de mulher” — descrição de um ato, dentro do Código de Santidade</p>
+  <p><b>Comentário demonstrando o erro:</b> A tradução literal da Almeida aqui está correta; o erro é o resumo. O hebraico não traz substantivo de identidade, não fala de mulheres entre si, não fala de afeto, casal ou orientação: fala de um ato entre machos, numa norma de pureza e fronteira de Israel (Lv 18:3), com pena de morte no capítulo 20 que ninguém defende hoje. Trocar a frase do ato pelo nome moderno de uma pessoa é trocar o réu. E atenção ao termo rabínico mishkav zakhur: é expressão dos rabinos, não frase da Torá (ver Capítulo 13).</p>
+</article>
+
+<article class="destaque-card">
+  <h3>DESTAQUE • Levítico 18:22; Ezequiel 16:50 • SELETIVIDADE</h3>
+  <p class="palavra-original" dir="rtl">תּוֹעֵבָה</p>
+  <p class="translit">to&#x27;evah (hebraico)</p>
+  <p class="rotulo-erro">✗ TRADUÇÃO ERRADA / PROJETADA</p>
+  <p class="traducao-errada"><s>“abominação homossexual” eterna e única, como se a palavra só existisse para esse verso</s></p>
+  <p class="rotulo-correta">✓ TRADUÇÃO CORRETA / LITERAL</p>
+  <p class="traducao-correta">“coisa detestável / abominação” dentro do sistema de pureza e fronteira de Israel</p>
+  <p><b>Comentário demonstrando o erro:</b> A tradução literal está correta; o uso é que é falso. To&#x27;evah marca também alimentos (Dt 14:3), idolatria, pesos falsos e práticas das nações. Se a palavra, sozinha, tornasse um verso lei eterna universal, o cardápio e o guarda-roupa de Levítico também seriam. Quem absolutiza só este verso deve apresentar o critério — ou admitir a seletividade. Milgrom (2000) e Brownson (2013, p. 273) mostram a lógica do sistema: pureza, procriação, fronteira e honra.</p>
+</article>
+
+<article class="destaque-card">
+  <h3>DESTAQUE • Gênesis 19:5; Juízes 19:22 • INTERPRETAÇÃO FALSA</h3>
+  <p class="palavra-original" dir="rtl">וְנֵדְעָה אֹתָם</p>
+  <p class="translit">ve-ned&#x27;ah otam, do verbo יָדַע (yada&#x27;, conhecer) (hebraico)</p>
+  <p class="rotulo-erro">✗ TRADUÇÃO ERRADA / PROJETADA</p>
+  <p class="traducao-errada"><s>“sodomia / homossexualidade” como nome do pecado de Sodoma</s></p>
+  <p class="rotulo-correta">✓ TRADUÇÃO CORRETA / LITERAL</p>
+  <p class="traducao-correta">“e os conheceremos” — exigência sexual de uma multidão a hóspedes estrangeiros: tentativa de estupro coletivo</p>
+  <p><b>Comentário demonstrando o erro:</b> Yada&#x27; em contexto sexual significa ter relação (Gn 4:1) e é o mesmo verbo consumado contra uma mulher em Jz 19:25, sem que ninguém conclua daí uma condenação da heterossexualidade. O crime nomeado no paralelo é “infâmia” (ha-nevalah, Jz 19:23-24) e Ezequiel define o pecado de Sodoma como soberba e abandono do pobre (Ez 16:49). O rótulo “sodomia” é criação medieval: não está no hebraico, não está no grego, não está em Gênesis.</p>
+</article>
+
+<article class="destaque-card">
+  <h3>DESTAQUE • Gênesis 1:27 • INTERPRETAÇÃO FALSA</h3>
+  <p class="palavra-original" dir="rtl">זָכָר וּנְקֵבָה</p>
+  <p class="translit">zakhar u-neqevah (hebraico)</p>
+  <p class="rotulo-erro">✗ TRADUÇÃO ERRADA / PROJETADA</p>
+  <p class="traducao-errada"><s>“Deus fez só homem e mulher, logo condenou os homossexuais” (inferência apresentada como tradução)</s></p>
+  <p class="rotulo-correta">✓ TRADUÇÃO CORRETA / LITERAL</p>
+  <p class="traducao-correta">“macho e fêmea os criou” — descrição da humanidade sexuada e fértil no poema da criação</p>
+  <p><b>Comentário demonstrando o erro:</b> Não há proibição nenhuma no versículo, nem lista de uniões condenadas, nem a categoria orientação. O mesmo Gênesis narra poligamia e concubinas sem condenação narrativa, e ninguém transforma isso em norma eterna. Descrição de criação não é código conjugal exaustivo: quem lê condenação aqui está acrescentando ao texto o que o texto não diz.</p>
+</article>
+
+<article class="destaque-card">
+  <h3>DESTAQUE • 1 Coríntios 6:9 • PROJEÇÃO</h3>
+  <p class="palavra-original">μαλακοί</p>
+  <p class="translit">malakoi (grego)</p>
+  <p class="rotulo-erro">✗ TRADUÇÃO ERRADA / PROJETADA</p>
+  <p class="traducao-errada"><s>“homossexuais” (fundido com o termo seguinte na RSV de 1946) ou “efeminados” como identidade</s></p>
+  <p class="rotulo-correta">✓ TRADUÇÃO CORRETA / LITERAL</p>
+  <p class="traducao-correta">“moles” — literalmente macios; nos Evangelhos, a palavra descreve roupas finas (Mt 11:8; Lc 7:25). Na lista de vícios, o sentido é disputado (papel passivo/efeminação no mundo antigo)</p>
+  <p><b>Comentário demonstrando o erro:</b> Uma palavra que serve para roupa fina não pode, sem mediação, nomear uma orientação sexual moderna. Dale Martin (1996, pp. 117–136) mostrou a disputa histórica dos usos; Loader (2012, p. 332) afirma que traduzir malakoi por “homossexual” é inapropriado. Termo disputado não sustenta condenação de pessoas — sustenta, no máximo, a confissão de que não sabemos com a certeza que o sermão finge ter.</p>
+</article>
+
+<article class="destaque-card">
+  <h3>DESTAQUE • 1 Coríntios 6:9; 1 Timóteo 1:10 • PROJEÇÃO</h3>
+  <p class="palavra-original">ἀρσενοκοῖται</p>
+  <p class="translit">arsenokoitai (grego)</p>
+  <p class="rotulo-erro">✗ TRADUÇÃO ERRADA / PROJETADA</p>
+  <p class="traducao-errada"><s>“homossexuais” (RSV, 1946 — primeira vez da palavra numa Bíblia; a própria RSV recuou em 1971) e “sodomitas” (Almeida antiga)</s></p>
+  <p class="rotulo-correta">✓ TRADUÇÃO CORRETA / LITERAL</p>
+  <p class="traducao-correta">“os que se deitam com machos” — composto raro de ἄρσην (macho) + κοίτη (leito/cama), atestado primeiro no Novo Testamento; sentido exato disputado entre exploração, abuso, prostituição e atos entre homens</p>
+  <p><b>Comentário demonstrando o erro:</b> A história das traduções é a prova: Lutero (1534) pôs Knabenschänder, “abusadores de meninos”; Almeida antiga, “sodomitas”; RSV (1946), “homosexuals”; NRSV (1989) e NRSVue (2021) ajustaram de novo. Quinhentos anos de opções diferentes provam que o sentido nunca foi óbvio. Gagnon (2001, pp. 312 e 325) sustenta eco de Levítico e reprovação de atos entre homens: conceda-se o máximo — ainda assim é ato antigo, não identidade, não orientação, não casal. Em 1Tm 1:10 o termo vem entre devassos e traficantes de pessoas: vizinhança de exploração, não de conjugalidade.</p>
+</article>
+
+<article class="destaque-card">
+  <h3>DESTAQUE • Romanos 1:26-27 • INTERPRETAÇÃO FALSA</h3>
+  <p class="palavra-original">παρὰ φύσιν</p>
+  <p class="translit">para physin (e πάθη ἀτιμίας, pathē atimias) (grego)</p>
+  <p class="rotulo-erro">✗ TRADUÇÃO ERRADA / PROJETADA</p>
+  <p class="traducao-errada"><s>“homossexualidade contra a natureza” como diagnóstico de uma identidade</s></p>
+  <p class="rotulo-correta">✓ TRADUÇÃO CORRETA / LITERAL</p>
+  <p class="traducao-correta">“contrário/além da natureza” e “paixões de desonra” — no argumento de Paulo sobre idolatria, troca e excesso; três vezes “Deus os entregou” (vv. 24, 26, 28)</p>
+  <p><b>Comentário demonstrando o erro:</b> A tradução literal está correta e nenhuma tradução séria insere “homossexuais” em Romanos 1, porque o grego não traz a palavra: Paulo escreve θήλειαι/ἄρσενες, fêmeas e machos. Phusis em Paulo também indica costume e papel social (1Co 11:14, o cabelo). O erro é ler o trecho sem idolatria, sem excesso e sem Romanos 2:1, onde o argumento se volta contra quem julga. Brooten (1996, p. 216) e Loader (2012, pp. 323–324) reconhecem a reprovação antiga de atos — nenhum dos dois encontra aqui o casal moderno.</p>
+</article>
+
+<article class="destaque-card">
+  <h3>DESTAQUE • Judas 7 • INSERÇÃO DEMONSTRÁVEL</h3>
+  <p class="palavra-original">σαρκὸς ἑτέρας</p>
+  <p class="translit">sarkos heteras (grego)</p>
+  <p class="rotulo-erro">✗ TRADUÇÃO ERRADA / PROJETADA</p>
+  <p class="traducao-errada"><s>“mesmo sexo / homossexualidade”</s></p>
+  <p class="rotulo-correta">✓ TRADUÇÃO CORRETA / LITERAL</p>
+  <p class="traducao-correta">“carne diferente/outra” — ἑτέρα (hetera) significa diferente, o oposto de igual</p>
+  <p><b>Comentário demonstrando o erro:</b> Este é erro de sinal trocado: se o alvo fosse o mesmo sexo, a palavra grega seria a contrária. No contexto, os visitantes de Gênesis 19 eram anjos e Judas 6 fala de anjos que abandonaram sua posição: “carne diferente” aponta para a fronteira humano/angélico (cf. Gn 6). A Almeida verte “indo após outra carne” — e o sermão lê “outra” como “igual”. É outro lugar onde dizem “homossexual” e o original diz outra coisa.</p>
+</article>
+
+<article class="destaque-card">
+  <h3>DESTAQUE • 2 Pedro 2:7 • PROJEÇÃO</h3>
+  <p class="palavra-original">ἀσέλγεια</p>
+  <p class="translit">aselgeia (grego)</p>
+  <p class="rotulo-erro">✗ TRADUÇÃO ERRADA / PROJETADA</p>
+  <p class="traducao-errada"><s>“homossexualidade” como pecado específico de Sodoma</s></p>
+  <p class="rotulo-correta">✓ TRADUÇÃO CORRETA / LITERAL</p>
+  <p class="traducao-correta">“libertinagem / desregramento” — termo genérico de excesso, usado para conduta impiedosa em geral</p>
+  <p><b>Comentário demonstrando o erro:</b> Aselgeia não nomeia combinação de sexos, identidade nem casal: nomeia excesso sem freio. Colar nela o rótulo moderno é repetir o gesto de 1946 sem nem ter uma palavra rara para desculpa. Sodoma, aqui como em Gênesis 19 e Ezequiel 16:49, é exemplo de impiedade violenta — não tratado sobre casais.</p>
+</article>
+
+<article class="destaque-card">
+  <h3>DESTAQUE • Mateus 19:4 • INTERPRETAÇÃO FALSA</h3>
+  <p class="palavra-original">ἄρσεν καὶ θῆλυ</p>
+  <p class="translit">arsen kai thēly (grego)</p>
+  <p class="rotulo-erro">✗ TRADUÇÃO ERRADA / PROJETADA</p>
+  <p class="traducao-errada"><s>“Jesus condenou os homossexuais”</s></p>
+  <p class="rotulo-correta">✓ TRADUÇÃO CORRETA / LITERAL</p>
+  <p class="traducao-correta">“macho e fêmea” — citação de Gênesis 1:27 dentro de uma resposta sobre divórcio (a pergunta de Mt 19:3)</p>
+  <p><b>Comentário demonstrando o erro:</b> Jesus não foi perguntado sobre casais homoafetivos e não falou deles em nenhum Evangelho. Transformar resposta sobre divórcio heterossexual em condenação de quem não estava na conversa é ventriloquia. E no mesmo capítulo Jesus acolhe os eunucos “que assim nasceram” (Mt 19:12), sem exigir mudança — padrão de inclusão que o sermão tradicional ignora.</p>
+</article>
+
+<article class="destaque-card">
+  <h3>DESTAQUE • 1 Coríntios 6:9; 1 Timóteo 1:10 • PROJEÇÃO</h3>
+  <p class="palavra-original">πόρνοι</p>
+  <p class="translit">pornoi (grego)</p>
+  <p class="rotulo-erro">✗ TRADUÇÃO ERRADA / PROJETADA</p>
+  <p class="traducao-errada"><s>leitura da lista inteira como se fosse uma lista sobre homossexualidade</s></p>
+  <p class="rotulo-correta">✓ TRADUÇÃO CORRETA / LITERAL</p>
+  <p class="traducao-correta">“devassos” — pessoas entregues à imoralidade sexual/exploração em geral, ao lado de idólatras, adúlteros, ladrões, avarentos, bêbados e traficantes de pessoas</p>
+  <p><b>Comentário demonstrando o erro:</b> A vizinhança da lista importa: os termos disputados estão entre injustiça, idolatria, adultério, roubo, avareza e tráfico de pessoas. É lista de vícios e exploração que excluem do Reino, não teoria moderna de orientação — e muito menos descrição de um casal fiel. Quem lê só dois itens da lista e pula os outros oito já declarou o critério: não é o texto, é o alvo.</p>
+</article>
+<p><b>Fecho do apêndice:</b> onde dizem “homossexual/sodomita”, o original diz consagrado a culto, moles, os que se deitam com machos em termo disputado, carne diferente, libertinagem, violência ou ato situado em sistema de pureza. A palavra moderna não estava lá; quem a colocou foi o tradutor e o pregador. Sem original, sem autoridade.</p>
+  <nav class="navcap">
+    <a href="#apendice-c">← Anterior</a>
+    <a href="#sumario">Sumário</a>
+    <a href="#referencias">Próximo →</a>
+  </nav>
+</section>
+<section id="referencias" class="capitulo">
+  <p class="voltar"><a href="#sumario">← Voltar ao sumário</a></p>
+  <h2>Referências Bibliográficas</h2>
+  <p class="pagref">Página 78 do PDF</p>
+  <p>DESTAQUE • 1 Coríntios 6:9; 1 Timóteo 1:10 • PROJEÇÃO</p>
+<p>πόρνοι pornoi (grego)</p>
+<h3>X — TRADUÇÃO ERRADA / PROJETADA</h3>
+<p>leitura da lista inteira como se fosse uma lista sobre homossexualidade</p>
+<p>» TRADUÇÃO CORRETA / LITERAL</p>
+<p>“devassos” — pessoas entregues à imoralidade sexual/exploração em geral, ao lado de idólatras, adúlteros, ladrões, avarentos, bêbados e traficantes de pessoas</p>
+<p>Comentário demonstrando o erro: A vizinhança da lista importa: os termos disputados estão entre injustiça, idolatria, adultério, roubo, avareza e tráfico de pessoas. É lista de vícios e exploração que excluem do Reino, não teoria moderna de orientação — e muito menos descrição de um casal fiel. Quem lê só dois itens da lista e pula os outros oito já declarou o critério: não é o texto, é o alvo.</p>
+<p>Fecho do apêndice: destacadas as palavras, comparadas as traduções e demonstrados os erros, o resultado é um só — onde dizem “homossexual/sodomita”, o original diz consagrado a culto, moles, os que se deitam com machos em termo disputado, carne diferente, libertinagem, violência ou ato situado em sistema de pureza. A palavra moderna não estava lá; quem a colocou foi o tradutor e o pregador. Sem original, sem autoridade.</p>
 <p>Referências Bibliográficas TALMUD BABILÔNICO. Sanhedrin 54a–b. (derivação rabínica de mishkevei ishah e leitura de Lv 18:22/20:13)</p>
 <p>DORFF, Elliot N.; NEVINS, Daniel S.; REISNER, Avram I. Homosexuality, Human Dignity and Halakhah. Responsum do Committee on Jewish Law and Standards, aprovado em 6 dez. 2006. (seção III: só um ato explicitamente proibido na Torá)</p>
 <p>BOYARIN, Daniel. Are There Any Jews in ‘The History of Sexuality’? Journal of the History of Sexuality, v. 5, n. 3, pp. 333–355, 1995. (proibição de mishkav zakhar limitada ao ato anal, pp. 339 e 343)</p>
 <p>AMERICAN PSYCHOLOGICAL ASSOCIATION. Answers to Your Questions: For a Better Understanding of Sexual Orientation and Homosexuality. Washington, DC: APA, 2008.</p>
-<p>COSTA, Angelo Brandelli; NARDI, Henrique Caetano. O casamento “homoafetivo” e a política da sexualidade. Estudos Feministas, Florianópolis,</p>
-<p>v. 23, n. 1, p. 137–150, jan.–abr. 2015.</p>
+<p>COSTA, Angelo Brandelli; NARDI, Henrique Caetano. O casamento “homoafetivo” e a política da sexualidade. Estudos Feministas, Florianópolis, v. 23, n. 1, p. 137–150, jan.–abr. 2015.</p>
 <p>DIAS, Maria Berenice. União Homossexual: o Preconceito e a Justiça. Porto Alegre: Livraria do Advogado, 2000. (obra em que cunhou “homoafetividade”; edições posteriores como Homoafetividade e os direitos LGBTI)</p>
 <p>DIAS, Maria Berenice. Homoafetividade: um novo substantivo. 6 nov. 2006. Disponível no site da autora.</p>
 <p>SUPREMO TRIBUNAL FEDERAL. ADI 4277 e ADPF 132, julgamento de 4–5 maio 2011: reconhecimento da união estável entre pessoas do mesmo sexo como entidade familiar.</p>
@@ -769,6 +995,14 @@ footer{text-align:center;color:#4a0e24;padding:24px 12px 40px;font-size:15px}
 <p>NISSINEN, Martti. Homoeroticism in the Biblical World: A Historical Perspective. Fortress Press, 1998.</p>
 <p>STONE, Ken. Practicing Safer Texts: Food, Sex and Bible in Queer Perspective. T&amp;T Clark, 2005.</p>
 <p>VINES, Matthew. God and the Gay Christian. Convergent Books, 2014. (introdução acessível)</p>
+<p>ARISTÓTELES. Tópicos; Refutações Sofísticas (Organon). (dialética, elenchus e falácias de linguagem)</p>
+<p>PLATÃO. Diálogos (Górgias; República). (método socrático de perguntas e refutação por concessões)</p>
+<p>SCHOPENHAUER, Arthur. Eristische Dialektik — Die Kunst, Recht zu behalten (Dialética Erística — A arte de ter razão). Escrito c. 1830–1831; publicação póstuma, 1864. (38 estratagemas — usados neste livro como detector de golpes, não como manual de trapaça)</p>
+<p>CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL DE 1988, arts. 1º, III; 3º, IV; 5º, caput, VI, VIII, X, XLI, XLII; 6º; 7º, XVIII, XXX; 196; 226; 227.</p>
+<p>STF, ADI 4277 e ADPF 132 (5 maio 2011) — união estável homoafetiva como entidade familiar; ADO 26 e MI 4733 (13 jun. 2019) — homofobia e transfobia como crime de racismo (Lei 7.716/1989), com esclarecimento de 2023 sobre injúria racial; ADI 5.543 (2020) — doação de sangue; ADI 4.275 e RE 670.422 (2018) — nome e gênero no registro civil; Tema 1.072, RE 1.211.446 (13 mar. 2024) — licença-maternidade da mãe não gestante.</p>
+<p>STJ, REsp 889.852/RS (2010) — adoção por casal homoafetivo; REsp 1.183.378/RS (2011) — casamento civil homoafetivo. CNJ, Resolução 175/2013 — cartórios não podem recusar casamento homoafetivo; Provimento 73/2018 — alteração de nome e gênero em cartório.</p>
+<p>BRASIL. Lei 7.716/1989 (crimes de racismo); Lei 8.069/1990 (ECA), art. 42; Lei 9.029/1995 (discriminação no trabalho); Lei 10.406/2002 (Código Civil), arts. 1.511, 1.694, 1.723, 1.829; Lei 11.340/2006 (Maria da Penha); Lei 12.852/2013 (Estatuto da Juventude), art. 17; Lei 13.709/2018 (LGPD), art. 5º, II; Decreto 8.727/2016 (nome social); Portaria GM/MS 2.836/2011 (Saúde Integral LGBT no SUS).</p>
+<p>ILGA WORLD. Pride Month: dados e mapas sobre leis que afetam pessoas LGBTI no mundo (atualização de 2026). (65 Estados-membros da ONU criminalizam atos consensuais entre pessoas do mesmo sexo; pena de morte legalmente prescrita em 7, sem plena certeza jurídica em outros 5)</p>
 <p>Texto hebraico: Westminster Leningrad Codex (Códice de Leningrado), domínio público — transcrições do Apêndice A.</p>
 <p>Texto grego: The Greek New Testament: SBL Edition (SBLGNT), Society of Biblical Literature/Logos, 2010, CC BY 4.0 — transcrições do Apêndice A.</p>
 <p>Ordenações Afonsinas (1446), Manuelinas (1521) e Filipinas (1603), Livro V — sodomia como pecado-crime; Código Criminal do Império do Brasil, Lei de 16 de dezembro de 1830.</p>
@@ -776,7 +1010,7 @@ footer{text-align:center;color:#4a0e24;padding:24px 12px 40px;font-size:15px}
 <p>APA, remoção da homossexualidade do DSM (1973); OMS, remoção da CID-10 (1990); STF, ADI 4277/ADPF 132 (2011) e ADO 26/MI 4733 (2019).</p>
 <p>Traduções literais do Apêndice A: Editora Cesar Independente, feitas dos originais para esta edição.</p>
   <nav class="navcap">
-    <a href="#apendice-c">← Anterior</a>
+    <a href="#apendice-d">← Anterior</a>
     <a href="#sumario">Sumário</a>
     <a href="#sumario">Próximo →</a>
   </nav>
